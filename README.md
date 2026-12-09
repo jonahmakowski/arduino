@@ -1,3 +1,7 @@
+# Examples
+- Under espnow/basic_led there is a simple example of pressing a button on one esp32 controlling the LED on another
+- Under espnow/range_test there is a simple range test where the transmitter keeps sending a signal to the reciver under espnow/basic_led/receiver which continues to flash the LED until the two go out of range
+
 # Resources
 ## General
 - [Arduino Docs homepage](https://docs.arduino.cc/)
